@@ -1,0 +1,14 @@
+{
+  "name": "sgdigital-web",
+  "compatibility_date": "2026-11-30",
+  "assets": {
+    "directory": "./public",
+    "html_handling": "auto-trailing-slash"
+  },
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  }
+}
