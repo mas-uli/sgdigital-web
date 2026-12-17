@@ -602,8 +602,13 @@ summary:focus-visible {
   color: var(--text-secondary);
 }
 
-.footer-links a:hover {
+.footer-links a:hover,
+.footer-links a[aria-current="page"] {
   color: var(--gold);
+}
+
+.footer-links a[aria-current="page"] {
+  font-weight: 600;
 }
 
 /* High Contrast & Forced Colors Support */
