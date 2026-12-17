@@ -1,0 +1,13 @@
+# Redirect alias rute Bahasa Indonesia dan variasi umum ke rute kanonik
+/kebijakan-privasi /privacy 301
+/kebijakan-privasi/ /privacy 301
+/privacy-policy /privacy 301
+/privacy-policy/ /privacy 301
+/syarat-ketentuan /tos 301
+/syarat-ketentuan/ /tos 301
+/terms /tos 301
+/terms/ /tos 301
+/penghapusan-akun /delete-account 301
+/penghapusan-akun/ /delete-account 301
+/hapus-akun /delete-account 301
+/hapus-akun/ /delete-account 301
